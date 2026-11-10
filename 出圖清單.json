@@ -1,0 +1,47 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "生活事蹟・1991 走進速食連鎖的第一線",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm documentary-style illustration of a busy early-1990s Taiwanese fast-food restaurant at lunchtime, a young Taiwanese male store manager in his mid-twenties wearing a neat short-sleeve uniform shirt and tie, coaching two crew members behind a clean stainless-steel counter, trays, fryers and menu lightboxes without any readable text or brand logos, soft golden afternoon light, optimistic and energetic mood, painterly realism with cream, sunflower yellow and tangerine accents, no text, no logos.",
+    "zh": "1991 年在國際速食連鎖門市擔任店經理的情境，不出現任何品牌標誌。"
+  },
+  {
+    "id": "IMG-002",
+    "section": "生活事蹟・1998 督導與人資",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm illustration of a Taiwanese male restaurant chain supervisor in his early thirties, glasses, holding a clipboard, conducting a store inspection and training session with three young staff members in a cozy late-1990s Taiwanese family restaurant, checklist and training binder on the table, friendly mentoring atmosphere, soft daylight, painterly realism in cream, sunflower yellow and tangerine tones, no text, no logos.",
+    "zh": "督導巡店、帶新人訓練的場景，呈現「人才是關鍵」。"
+  },
+  {
+    "id": "IMG-003",
+    "section": "生活事蹟・2000s 國際品牌總部的歷練",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm illustration of a franchise headquarters strategy meeting in Taiwan in the 2000s, a Taiwanese male operations director in his late thirties with glasses standing at a large map of Taiwan and East Asia dotted with store location pins, colleagues around a conference table with charts and store layout plans, bright confident atmosphere, painterly realism in cream, sunflower yellow and tangerine palette, no readable text, no brand logos.",
+    "zh": "連鎖總部展店策略會議，地圖上標滿門市據點。"
+  },
+  {
+    "id": "IMG-004",
+    "section": "公益足跡・模式一 免費診斷",
+    "type": "概念",
+    "ratio": "16:10",
+    "ref": "000.jpg（朱志成形象照，用於人物相貌參考）",
+    "prompt": "Warm, sunny illustration of a friendly Taiwanese male business consultant around sixty with short dark hair and rectangular glasses, wearing a light blue shirt, sitting at a small cafe table giving a free consultation to a young female food-stall owner, notebook with simple sketched diagrams and two cups of tea on the table, encouraging smiles, morning light through windows, painterly realism in cream, sunflower yellow and soft green accents, no text, no logos.",
+    "zh": "顧問替小品牌老闆做免費初步診斷的溫暖場景。"
+  },
+  {
+    "id": "IMG-005",
+    "section": "學經歷・重要時刻照片列（1991 起 國際連鎖餐飲主管時期）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Nostalgic warm illustration of a 1990s Taiwanese fast-food restaurant storefront at dusk with glowing windows, a young Taiwanese male manager in uniform shirt and tie standing proudly at the entrance with his crew, clean modern-for-the-era design, no readable signage, no brand logos, golden hour light, painterly realism in cream, sunflower yellow and tangerine tones, no text.",
+    "zh": "1990 年代連鎖門市外觀與年輕店經理，象徵職涯起點。"
+  }
+]
